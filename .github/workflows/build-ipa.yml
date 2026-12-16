@@ -41,7 +41,7 @@ jobs:
       - name: Install tools
         run: |
           brew unlink openssl@1.1 || true
-          brew unlink openssl@3 || true
+          brew install openssl@3
           brew link --overwrite openssl@3
           brew install make dpkg ldid
           python3 -m pip install --break-system-packages git+https://github.com/asdfzxcvbn/pyzule-rw.git
